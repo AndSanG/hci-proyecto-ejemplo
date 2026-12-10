@@ -36,6 +36,7 @@ Cada uno con el dato que lo justifica (ver también `05-sprints.md`).
 | Qué | Textos | Dato |
 |---|---|---|
 | Pantalla "Reserva confirmada", después de "Confirmar reserva" | Título "Reserva confirmada"; "Tu cubículo está reservado:"; lista "Tus reservas"; botón "Hacer otra reserva" | Línea base T2: 5 de 6 no sabían si la reserva quedó hecha; E4 |
+| Pantalla "¿Cuántas personas son?" antes de Elegir hora (H5); el "4 personas" fijo pasa a ser el número elegido, con "Cambiar" en Confirmar reserva | Título "¿Cuántas personas son?"; "Te mostramos solo los cubículos donde caben."; opciones "2 personas" a "6 personas"; botón "Siguiente" | 3 de 5 entrevistados reservaron uno donde no cabían (E1, E3, E5); ficha del vecino del sprint 1 |
 | Horas y cubículos ocupados | En la opción: "Ocupada" o "Ocupado"; no se pueden elegir | Encuesta: 8 de 24 no encontraron la hora libre; línea base: 4 de 6 eligieron una hora ocupada |
 
 ## Cambios del P2 respecto a la interfaz original

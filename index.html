@@ -13,12 +13,23 @@
 </head>
 <body>
   <main>
+    <!-- H5: pantalla agregada (no está en el Figma): 3 de 5 entrevistados reservaron un cubículo donde no cabían -->
+    <section data-pantalla="personas">
+      <h2>¿Cuántas personas son?</h2>
+      <p class="subtitulo">Te mostramos solo los cubículos donde caben.</p>
+      <div class="opciones" id="lista-personas"></div>
+      <div class="acciones">
+        <button class="boton principal" id="personas-siguiente" disabled>Siguiente</button>
+      </div>
+    </section>
+
     <!-- H1: Elegir hora (Figma, pantalla 1) -->
     <section data-pantalla="hora">
       <h2>Elegir hora</h2>
-      <p class="subtitulo">Mañana · 4 personas</p>
+      <p class="subtitulo" id="subtitulo-hora"></p>
       <div class="opciones" id="lista-horas"></div>
       <div class="acciones">
+        <a class="boton" href="#/personas">Atrás</a>
         <button class="boton principal" id="hora-siguiente" disabled>Siguiente</button>
       </div>
     </section>
@@ -40,7 +51,8 @@
       <p class="subtitulo">Revisa los datos de tu reserva.</p>
       <div class="dato">
         <span class="etiqueta">Día y personas</span>
-        <strong>Mañana · 4 personas</strong>
+        <strong id="resumen-personas"></strong>
+        <a class="cambiar" href="#/personas" aria-label="Cambiar cuántas personas son">Cambiar</a>
       </div>
       <div class="dato">
         <span class="etiqueta">Hora</span>
@@ -70,7 +82,7 @@
       <h3>Tus reservas</h3>
       <ul class="reservas" id="lista-reservas"></ul>
       <div class="acciones">
-        <a class="boton principal" href="#/hora">Hacer otra reserva</a>
+        <a class="boton principal" href="#/personas">Hacer otra reserva</a>
       </div>
     </section>
   </main>

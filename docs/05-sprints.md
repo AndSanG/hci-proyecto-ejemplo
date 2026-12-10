@@ -48,3 +48,10 @@ Sigue H5 (cuántas personas) y H6 (cancelar). Nos frena: no tenemos la disponibi
 
 | Historia | Qué se construyó | Quién la revisó | Commit |
 |---|---|---|---|
+| H5 | Pantalla "¿Cuántas personas son?" al inicio; Elegir cubículo muestra solo los que caben y los subtítulos y el resumen dicen el número elegido | integrante 1 | H5: elegir cuántas personas son |
+
+### Diferencias con el Figma y decisión
+
+| Diferencia | ¿La dejamos o la corregimos? | Dato o razón |
+|---|---|---|
+| Pantalla nueva "¿Cuántas personas son?" | La dejamos | 3 de 5 entrevistados no cabían en el cubículo que reservaron |
