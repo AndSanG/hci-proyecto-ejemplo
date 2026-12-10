@@ -1,0 +1,38 @@
+/* Variables de diseño. Salen de docs/DESIGN.md: si cambian un valor, cámbienlo en los dos.
+   Los componentes usan estas variables; no escriban colores ni tamaños sueltos en estilos.css. */
+:root {
+  /* Colores */
+  --color-primary: #8f0000;
+  --color-on-primary: #ffffff;
+  --color-surface: #ffffff;
+  --color-surface-alt: #f2f2f2;
+  --color-on-surface: #111111;
+  --color-on-surface-muted: #555555;
+  --color-line: #cccccc;
+  --color-success: #2e7d32;
+  --color-error: #c62828;
+  --color-focus: #1565c0;
+
+  /* Tipografía */
+  --font-family: "Inter", Arial, Helvetica, sans-serif;
+  --font-size-title: 24px;
+  --font-size-body: 16px;
+  --font-size-label: 16px;
+  --font-weight-bold: 700;
+  --line-height-title: 1.25;
+  --line-height-body: 1.5;
+
+  /* Radios */
+  --rounded-sm: 4px;
+  --rounded-md: 6px;
+
+  /* Espaciado */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+  --touch-target: 48px;
+  --content-width: 480px;
+  --button-main-height: 56px;
+}

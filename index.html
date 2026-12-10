@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reserva de cubículos, Biblioteca UDLA</title>
+  <!-- Inter, la tipografía del Figma (docs/DESIGN.md). Si no carga, se usa Arial. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <main>
+    <!-- H1: Elegir hora (Figma, pantalla 1) -->
+    <section data-pantalla="hora">
+      <h2>Elegir hora</h2>
+      <p class="subtitulo">Mañana · 4 personas</p>
+      <div class="opciones" id="lista-horas"></div>
+      <div class="acciones">
+        <button class="boton principal" id="hora-siguiente" disabled>Siguiente</button>
+      </div>
+    </section>
+
+    <!-- H2: Elegir cubículo (Figma, pantalla 2) -->
+    <section data-pantalla="cubiculo">
+      <h2>Elegir cubículo</h2>
+      <p class="subtitulo" id="subtitulo-cubiculo"></p>
+      <div class="opciones" id="lista-cubiculos"></div>
+      <div class="acciones">
+        <a class="boton" href="#/hora">Atrás</a>
+        <button class="boton principal" id="cubiculo-confirmar" disabled>Confirmar</button>
+      </div>
+    </section>
+
+    <!-- H3: Confirmar reserva (Figma, pantalla 3) -->
+    <section data-pantalla="confirmar">
+      <h2>Confirmar reserva</h2>
+      <p class="subtitulo">Revisa los datos de tu reserva.</p>
+      <div class="dato">
+        <span class="etiqueta">Día y personas</span>
+        <strong>Mañana · 4 personas</strong>
+      </div>
+      <div class="dato">
+        <span class="etiqueta">Hora</span>
+        <strong id="resumen-hora"></strong>
+        <a class="cambiar" href="#/hora" aria-label="Cambiar la hora">Cambiar</a>
+      </div>
+      <div class="dato">
+        <span class="etiqueta">Cubículo</span>
+        <strong id="resumen-cubiculo"></strong>
+        <span class="detalle" id="resumen-detalle"></span>
+        <a class="cambiar" href="#/cubiculo" aria-label="Cambiar el cubículo">Cambiar</a>
+      </div>
+      <p class="ayuda">Puedes cambiar la hora o el cubículo antes de confirmar.</p>
+      <div class="acciones">
+        <a class="boton" href="#/cubiculo">Atrás</a>
+        <button class="boton principal" id="confirmar-reserva">Confirmar reserva</button>
+      </div>
+    </section>
+
+    <!-- H3: pantalla agregada (no está en el Figma): línea base T2, 5 de 6 no sabían si la reserva quedó hecha -->
+    <section data-pantalla="confirmada">
+      <h2>Reserva confirmada</h2>
+      <div class="aviso exito" role="status">
+        <p>Tu cubículo está reservado:</p>
+        <p><strong id="ultima-reserva"></strong></p>
+      </div>
+      <h3>Tus reservas</h3>
+      <ul class="reservas" id="lista-reservas"></ul>
+      <div class="acciones">
+        <a class="boton principal" href="#/hora">Hacer otra reserva</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Scripts normales (sin type="module"), para que funcione también con doble clic. -->
+  <script src="js/datos.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/reserva.js"></script>
+</body>
+</html>
