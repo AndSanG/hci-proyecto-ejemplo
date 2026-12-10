@@ -18,7 +18,7 @@ Los estudiantes que estudian en grupo necesitan un cubículo de la biblioteca a 
 
 ## Qué significa "funcionando" en este proyecto
 
-1. Se abre desde una URL pública en el computador del laboratorio y en un celular.
+1. Se abre desde una URL pública en el computador del laboratorio y en un celular (si la app es solo de teléfono, en el computador se ve dentro del marco de celular: `docs/DESIGN.md`, Layout).
 2. Las tareas de prueba del P2 se completan de principio a fin con datos que se guardan (`localStorage`).
 3. Cada cambio respecto a la interfaz original responde a un hallazgo del P1 o a un dato del P2.
 4. Tiene un modo o ajustes de accesibilidad cognitiva (lectura fácil, pasos cortos, texto más grande), según W3C COGA.

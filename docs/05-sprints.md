@@ -55,3 +55,9 @@ Sigue H5 (cuántas personas) y H6 (cancelar). Nos frena: no tenemos la disponibi
 | Diferencia | ¿La dejamos o la corregimos? | Dato o razón |
 |---|---|---|
 | Pantalla nueva "¿Cuántas personas son?" | La dejamos | 3 de 5 entrevistados no cabían en el cubículo que reservaron |
+
+### Cambios de la plantilla (no son historias)
+
+- **Vista: celular** (`docs/DESIGN.md`, Layout): en el computador la app se ve dentro de un marco de celular, sin diseñar versión de escritorio. Dato: el Figma solo tiene pantallas de teléfono y 19 de 24 reservan desde el celular.
+- **Instalable:** `manifest.json` con el nombre de la app e ícono propio en `img/` (una puerta, el cubículo), para agregarla a la pantalla de inicio.
+- **Skills de diseño** en `.agents/skills/`: `interface-design` e `interface-evaluation` (ver `prompts/03-revisar.md`).

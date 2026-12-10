@@ -135,3 +135,23 @@ main { padding: var(--space-xl) var(--space-lg); }
 
 .reservas { padding-left: var(--space-lg); }
 h3 { font-size: var(--font-size-body); margin: var(--space-lg) 0 var(--space-sm); }
+
+/* Vista solo celular (data-vista="celular" en <html>), para apps que en Figma son solo de teléfono.
+   En el celular no cambia nada. En una pantalla ancha (el computador del laboratorio) la app se ve
+   dentro de un marco de 390 px, así se puede abrir y probar en los dos sin diseñar una versión de escritorio.
+   Ojo: dentro del marco usen position: sticky (no fixed) para barras de arriba o de abajo. */
+@media (min-width: 600px) {
+  html[data-vista="celular"] {
+    background: var(--color-backdrop);
+    overflow: hidden; /* el que se desplaza es el marco, no la página */
+  }
+  html[data-vista="celular"] body {
+    width: calc(var(--frame-width) + 2 * var(--frame-border));
+    height: min(var(--frame-height), calc(100vh - 2 * var(--space-lg)));
+    margin: var(--space-lg) auto;
+    overflow-y: auto;
+    scrollbar-width: none; /* como en un celular: sin barra que le quite ancho a los 390 px */
+    border: var(--frame-border) solid var(--color-frame);
+    border-radius: var(--rounded-frame);
+  }
+}
