@@ -29,7 +29,9 @@ Lo que sigue es la guía de la plantilla, igual que en su repositorio.
 | Pruebas con usuarios | [docs/07-pruebas.md](docs/07-pruebas.md) | Semana 15 |
 | Instrucciones para el agente | [AGENTS.md](AGENTS.md) | Ya está escrito: no lo cambien salvo que el docente lo pida |
 | Prompts listos | [prompts/](prompts/) | Para copiar y pegar |
+| Skills de diseño y evaluación heurística | [.agents/skills/](.agents/skills/) | Ya están: el agente las usa al diseñar una pantalla y al revisar |
 | La aplicación | `index.html`, `css/`, `js/` | La construye el agente, la revisan ustedes |
+| Nombre e ícono para instalarla en el celular | `manifest.json` e `img/` | Su Figma (el ícono de la app) |
 
 ## Paso 1. Su copia del repositorio
 
@@ -58,6 +60,16 @@ El agente construye con lo que ustedes le dan. Si los docs están vacíos, va a 
 1. Completen cada archivo de `docs/` con lo que ya tienen del P1, del P2 y del Taller ágil. Cada `TODO:` es algo por completar: bórrenlo cuando lo llenen.
 2. Exporten de Figma las pantallas del flujo principal (seleccionar el marco → Export → PNG) y súbanlas a `docs/figma/`.
 3. Copien los colores y la tipografía de su Figma en `docs/DESIGN.md`.
+4. En `docs/DESIGN.md`, sección *Layout*, elijan la **vista** (ver abajo).
+
+### Si su Figma es solo una app de teléfono
+
+No hace falta diseñar una versión para computador. Elijan **Vista: celular** en `docs/DESIGN.md` y el agente pone `data-vista="celular"` en la primera línea de `index.html` (`<html lang="es" data-vista="celular">`). Es el mismo HTML:
+
+- en el celular se ve a pantalla completa, como una app;
+- en el computador del laboratorio aparece centrada dentro de un marco de celular de 390 × 844, así se puede abrir y probar en los dos (el punto 1 de "funcionando").
+
+Si su Figma sí tiene versión de computador, o la app se usa en los dos, dejen **Vista: todas**.
 
 Antes de entregar busquen `TODO:` en `docs/`, en `index.html` y en este README (en VS Code: Ctrl o Cmd + Shift + F). No debe quedar ninguno. (`AGENTS.md` y `prompts/` lo nombran a propósito: esos no se tocan.)
 
@@ -84,6 +96,15 @@ Al inicio de cada clase les pregunto **¿cómo van?**: qué hicieron, qué sigue
 4. Ábranla en el celular. Cada commit que suban a `main` se publica solo en 1 o 2 minutos.
 
 ¿Sale 404? Esperen otro minuto y revisen que `index.html` esté en la raíz del repositorio, con ese nombre y en minúsculas.
+
+### Instalarla en el celular (opcional)
+
+Con la URL publicada se puede agregar a la pantalla de inicio y abre sin la barra del navegador, como una app:
+
+- **Android (Chrome):** menú ⋮ → *Agregar a la pantalla principal* (o *Instalar app*).
+- **iPhone (Safari):** botón Compartir → *Agregar a inicio*.
+
+Antes, cambien en `manifest.json` el nombre (`name` y `short_name`, el de su app) y el color (`theme_color`, el `--color-primary` de `css/tokens.css`), y reemplacen `img/icono-192.png` e `img/icono-512.png` por el ícono de su app exportado de Figma en PNG cuadrado de 192 y 512 px. Se lo pueden pedir al agente.
 
 ### Netlify (opcional)
 

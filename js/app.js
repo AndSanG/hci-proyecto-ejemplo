@@ -25,6 +25,7 @@ function mostrar(nombre) {
     titulo.focus();
   }
   window.scrollTo(0, 0);
+  document.body.scrollTop = 0; // en la vista solo celular, el que se desplaza es el marco (body)
 }
 
 function irA(nombre) {

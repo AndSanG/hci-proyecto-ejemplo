@@ -10,6 +10,8 @@ colors:
   on-surface: "#111111"
   on-surface-muted: "#555555"
   line: "#cccccc"
+  frame: "#222222"
+  backdrop: "#e6e6e6"
   success: "#2e7d32"
   error: "#c62828"
   focus: "#1565c0"
@@ -32,6 +34,7 @@ typography:
 rounded:
   sm: 4px
   md: 6px
+  frame: 44px
 spacing:
   xs: 4px
   sm: 8px
@@ -61,6 +64,13 @@ components:
     backgroundColor: "{colors.surface-alt}"
     textColor: "{colors.primary}"
     rounded: "{rounded.md}"
+  phone-frame:
+    backgroundColor: "{colors.backdrop}"
+    borderColor: "{colors.frame}"
+    rounded: "{rounded.frame}"
+    width: 390px
+    height: 844px
+    border: 12px
 ---
 
 # DESIGN.md
@@ -84,7 +94,9 @@ Inter (Google Fonts), con Arial de respaldo. Títulos 24 px en negrita; texto y 
 
 ## Layout
 
-Celular primero (390 px), una columna con márgenes de 24 px. Botones abajo: "Atrás" (secundario) encima de la acción principal. En escritorio, la misma columna centrada.
+Celular primero (390 px), una columna con márgenes de 24 px. Botones abajo: "Atrás" (secundario) encima de la acción principal. 
+
+**Vista:** `celular`. El Figma solo tiene pantallas de teléfono (390 × 844) y la reserva se hace entre clases, desde el celular (persona; encuesta: 19 de 24 reservan desde el celular). No se diseña versión de escritorio: en el computador la app se ve dentro de un marco de celular (`phone-frame`), activado con `data-vista="celular"` en `index.html`.
 
 ## Components
 
