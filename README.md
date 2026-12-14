@@ -24,9 +24,9 @@ Lo que sigue es la guía de la plantilla, igual que en su repositorio.
 | Pantallas, textos y capturas del Figma | [docs/03-figma.md](docs/03-figma.md) y [docs/figma/](docs/figma/) | Progreso 2 (Taller de Figma y Funcionamiento) |
 | Colores, tipografía y espaciado | [docs/DESIGN.md](docs/DESIGN.md) y [css/tokens.css](css/tokens.css) | Su Figma |
 | Historias de usuario y plan de sprints | [docs/04-backlog.md](docs/04-backlog.md) | Taller ágil (semana 11) |
-| Lo que pasa en cada sprint | [docs/05-sprints.md](docs/05-sprints.md) | Semanas 12 a 15 |
+| Lo que pasa en el sprint | [docs/05-sprints.md](docs/05-sprints.md) | Semana 12 (sprint 1) |
 | Declaración de uso de IA | [docs/06-ia.md](docs/06-ia.md) | Cada sesión con la IA |
-| Pruebas con usuarios | [docs/07-pruebas.md](docs/07-pruebas.md) | Semana 15 |
+| Tecnología: qué usaron, cómo se ejecuta y cómo se publica | [docs/07-tecnologia.md](docs/07-tecnologia.md) | Su elección (obligatorio) |
 | Instrucciones para el agente | [AGENTS.md](AGENTS.md) | Ya está escrito: no lo cambien salvo que el docente lo pida |
 | Prompts listos | [prompts/](prompts/) | Para copiar y pegar |
 | Skills de diseño y evaluación heurística | [.agents/skills/](.agents/skills/) | Ya están: el agente las usa al diseñar una pantalla y al revisar |
@@ -52,6 +52,22 @@ El proyecto es HTML, CSS y JavaScript sin instalar nada: funciona igual en las t
 Para ver la app mientras trabajan: abran `index.html` en el navegador (doble clic) o, en VS Code y Codespaces, con la extensión **Live Server** (clic derecho en `index.html` → *Open with Live Server*).
 
 **Copilot gratis:** con la cuenta de estudiante de [GitHub Education](https://education.github.com/pack) tienen Copilot Pro sin costo y más cuota de Codespaces.
+
+### Si prefieren otra tecnología
+
+La plantilla es el camino recomendado, pero pueden usar otra con la que se sientan más cómodos. Por ejemplo:
+
+- React, Vite o Svelte;
+- Flutter web;
+- un generador como Figma Make, Lovable, v0 o Bolt.
+
+También eligen la IA, dónde publicar (GitHub Pages, Netlify, Vercel, Firebase Hosting u otro) y cómo guardar los datos (localStorage, un JSON, Firebase, Supabase o datos simulados).
+
+Lo que no cambia:
+
+1. **El proyecto queda documentado en `docs/`** de este repositorio. Si usan un generador sin código, el repositorio guarda igual los docs, el enlace al proyecto y lo que puedan exportar.
+2. **`docs/07-tecnologia.md`** dice qué usaron y por qué, cómo se ejecuta y cómo se publica. El agente lo lee antes de construir.
+3. **Nunca suban claves, tokens ni contraseñas** al repositorio.
 
 ## Paso 3. Llenen los docs (antes de construir)
 
