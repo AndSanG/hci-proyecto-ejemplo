@@ -12,6 +12,8 @@ Lee docs/04-backlog.md y docs/05-sprints.md y el historial de commits del sprint
    decidamos nosotros.
 3. Propón el objetivo del siguiente sprint en una frase, con sus historias.
 4. Dime qué escribir en la primera línea del README (URL publicada).
+5. Revisa que docs/07-tecnologia.md diga qué usamos y por qué, cómo se ejecuta
+   y cómo se publica, y que coincida con lo que hay en el repositorio.
 No inventes resultados de pruebas: deja en blanco lo que no te consta.
 ```
 

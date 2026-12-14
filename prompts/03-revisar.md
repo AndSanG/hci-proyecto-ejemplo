@@ -21,7 +21,7 @@ accesibilidad de AGENTS.md. No cambies nada todavía: dame una tabla con cada
 punto, si cumple, dónde falla (archivo y línea) y cómo lo corregirías.
 ```
 
-## Evaluación heurística (opcional, recomendada antes de la semana 15)
+## Evaluación heurística (opcional, recomendada antes de entregar)
 
 ```
 Usa la skill interface-evaluation para evaluar la tarea principal de nuestra app
